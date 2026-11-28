@@ -148,7 +148,7 @@
   font-size: 15px;
   line-height: 1;
   transform: scaleX(-1);
-  animation: train-right-to-left 9s linear infinite;
+  animation: train-left-to-right 9s linear infinite;
 }
 
 @keyframes trainMove {
