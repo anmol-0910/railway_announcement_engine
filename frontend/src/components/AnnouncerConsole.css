@@ -1,0 +1,145 @@
+/* frontend/src/components/AnnouncerConsole.css */
+.console-card h2 {
+  color: var(--primary);
+  margin-bottom: 4px;
+  font-size: 1.35rem;
+}
+
+.console-sub {
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  margin-bottom: 14px;
+}
+
+.console-heading-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.console-icon {
+  font-size: 1.35rem;
+  color: var(--accent);
+  margin-top: 3px;
+}
+
+.console-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.logout-btn,
+.add-row-btn {
+  background: #f1f5f9;
+  color: var(--primary);
+  border: 1px solid #cbd5e1;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.logout-btn:hover,
+.add-row-btn:hover {
+  background: #e2e8f0;
+}
+
+.console-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.field-label {
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--text-main);
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.console-input,
+.console-textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  outline: none;
+  background: #ffffff;
+  color: var(--text-main);
+}
+
+.console-input:focus,
+.console-textarea:focus {
+  border-color: var(--primary);
+}
+
+.schedule-editor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 6px;
+}
+
+.rows-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.schedule-edit-row {
+  display: grid;
+  grid-template-columns: 95px 1.4fr 110px 95px 115px auto;
+  gap: 8px;
+  align-items: center;
+}
+
+.remove-row-btn {
+  background: #fee2e2;
+  color: #dc2626;
+  border: 1px solid #fca5a5;
+  border-radius: 10px;
+  padding: 11px 12px;
+  cursor: pointer;
+}
+
+.remove-row-btn:hover {
+  background: #fecaca;
+}
+
+.console-status {
+  font-weight: 700;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 10px;
+}
+
+.success-status {
+  background: #f0fdf4;
+  color: #15803d;
+  border: 1px solid #86efac;
+}
+
+.error-status {
+  background: #fef2f2;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+}
+
+@media (max-width: 720px) {
+  .schedule-edit-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
