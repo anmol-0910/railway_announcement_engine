@@ -148,15 +148,15 @@
   font-size: 15px;
   line-height: 1;
   transform: scaleX(-1);
-  animation: train-left-to-right 9s linear infinite;
+  animation: train-right-to-left 9s linear infinite;
 }
 
 @keyframes trainMove {
   0% {
-    transform: translateX(-120%);
+    transform: translateX(100vw) scaleX(-1);
   }
   100% {
-    transform: translateX(100vw);
+    transform: translateX(-120%) scaleX(-1);
   }
 }
 
