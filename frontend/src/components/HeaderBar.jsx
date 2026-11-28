@@ -31,7 +31,7 @@ export default function HeaderBar({
     return () => clearInterval(timer);
   }, []);
 
-  const primaryLogoSrc = "/Indian_railways_18_star_logo.jpg";
+  const primaryLogoSrc = "logo.jpg";
 
   return (
     <header className="rail-header">
