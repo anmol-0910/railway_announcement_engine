@@ -3,14 +3,17 @@ import os
 import queue
 import time
 from flask import Flask, Response, jsonify, request
+from flask_cors import CORS
 from deep_translator import GoogleTranslator, MyMemoryTranslator
 from gtts import gTTS
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 STATIC_DIR = os.path.join(BASE_DIR, "static")
 AUDIO_DIR = os.path.join(STATIC_DIR, "audio")
+os.makedirs(AUDIO_DIR, exist_ok=True)
 
 app = Flask(__name__, static_folder=STATIC_DIR, static_url_path="/static")
+CORS(app, supports_credentials=True)
 
 # Map target language codes to GoogleTranslator target codes
 TRANSLATOR_LANG_MAP = {
