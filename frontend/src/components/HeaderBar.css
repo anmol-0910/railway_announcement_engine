@@ -151,14 +151,15 @@
   animation: train-left-to-right 9s linear infinite;
 }
 
-@keyframes train-left-to-right {
+@keyframes trainMove {
   0% {
-    transform: translateX(0) scaleX(-1);
+    transform: translateX(-120%);
   }
   100% {
-    transform: translateX(calc(-100vw - 120px)) scaleX(-1);
+    transform: translateX(100vw);
   }
 }
+
 
 @keyframes pulse {
   0% {
