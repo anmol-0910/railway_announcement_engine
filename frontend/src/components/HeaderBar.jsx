@@ -31,7 +31,7 @@ export default function HeaderBar({
     return () => clearInterval(timer);
   }, []);
 
-  const primaryLogoSrc = `${(apiBase || "").replace(/\/$/, "")}/static/Indian_railways_18_star_logo.jpg`;
+  const primaryLogoSrc = "/Indian_railways_18_star_logo.jpg";
 
   return (
     <header className="rail-header">
@@ -114,7 +114,7 @@ export default function HeaderBar({
       </nav>
 
       <div className="train-track" aria-hidden="true">
-        <span className="running-train">🚂</span>
+        <span className="running-train">🚂🚃🚃🚃🚃🚃🚃</span>
       </div>
     </header>
   );
