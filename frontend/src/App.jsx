@@ -5,7 +5,7 @@ import AnnouncerConsole from "./components/AnnouncerConsole";
 import InfoModals from "./components/InfoModals";
 import FooterBar from "./components/FooterBar";
 
-const apiBase = (import.meta.env.VITE_API_URL || "").replace(/\/$/, "");
+const apiBase = (import.meta.env.VITE_API_BASE_URL || "").replace(/\/$/, "");
 
 export default function App() {
   const [view, setView] = useState("passenger");
