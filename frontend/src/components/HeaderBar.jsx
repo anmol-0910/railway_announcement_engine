@@ -114,7 +114,7 @@ export default function HeaderBar({
       </nav>
 
       <div className="train-track" aria-hidden="true">
-        <span className="running-train">🚂🚃🚃🚃🚃🚃🚃</span>
+        <span className="running-train">🚂🚃🚃🚃🚃</span>
       </div>
     </header>
   );
